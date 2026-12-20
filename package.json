@@ -1,0 +1,23 @@
+{
+  "name": "racelab",
+  "version": "1.0.0",
+  "description": "Explore race conditions with React and .NET 10 WebAssembly",
+  "scripts": {
+    "test": "tsc --noEmit && dotnet run --project Checks.csproj -c Release",
+    "build": "tsc --noEmit && dotnet publish RaceLab.csproj -c Release -o bin/published && node build.mjs",
+    "start": "dotnet run --project Api.csproj -c Release --urls http://localhost:5077"
+  },
+  "type": "module",
+  "dependencies": {
+    "lucide-react": "^0.577.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.3.4",
+    "@types/react-dom": "^19.3.0",
+    "esbuild": "^0.27.4",
+    "typescript": "5.9"
+  },
+  "private": true
+}
